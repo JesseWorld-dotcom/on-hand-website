@@ -1,0 +1,56 @@
+:root{
+    --div-clr: rgba(255, 255, 255, 0.247);
+}
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, rgb(59, 59, 59), rgb(253, 253, 253), rgb(59, 59,59), rgb(253, 253, 253));
+}
+.container{
+    display: flex;
+    margin: 20px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+#first{
+    background-color: var(--div-clr);
+    border-radius: 10%;
+    margin: 20px;
+    padding: min(20px, 10%);
+    backdrop-filter: blur(10px);
+}
+#second{
+    background-color: var(--div-clr);
+    border-radius: 10%;
+    margin: 20px;
+    padding: min(20px, 10%);
+    backdrop-filter: blur(10px);
+}
+#third{
+    background-color: var(--div-clr);
+    border-radius: 10%;
+    margin: 20px;
+    padding: min(20px, 10%);
+    backdrop-filter: blur(10px);
+}
+.btn{
+    padding: 15px;
+    border-radius: 30%;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.315);
+    transition: 0.9s ease-in;
+    margin-top: auto;
+}
+.btn:hover{
+    background-color: rgb(255, 70, 70);
+}
+
+
+
